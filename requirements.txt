@@ -1,0 +1,8 @@
+streamlit
+pandas
+pdfplumber
+Pillow
+pytesseract
+python-dotenv
+requests
+openpyxl

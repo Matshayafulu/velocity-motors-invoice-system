@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/invoices/*
+data/processed/*
+data/exports/*
+database/*.db
